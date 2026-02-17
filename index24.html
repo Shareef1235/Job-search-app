@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobSearch Pro</title>
+    <link rel="stylesheet" href="style24.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💼 JobSearch Pro</h1>
+            <p>Find your dream job in real-time</p>
+        </header>
+        <section class="search-section">
+            <div class="search-box">
+                <input type="text" id="searchTitle" placeholder="Job Title (e.g., Developer)">
+                <input type="text" id="searchCompany" placeholder="Company">
+                <input type="text" id="searchLocation" placeholder="Location (e.g., Hyderabad)">
+                <input type="text" id="searchType" placeholder="Type (Full-time, Remote)">
+                <button class="filter-btn" onclick="filterJobs()">🔍 Search</button>
+                <button class="filter-btn" onclick="clearFilters()" style="background: #ff6b6b;">Clear</button>
+            </div>
+        </section>
+        <section class="jobs-grid" id="jobsGrid">
+            <!-- Jobs populated by JS -->
+        </section>
+    </div>
+    <script src="script24.js"></script>
+</body>
+</html>
